@@ -1,0 +1,10 @@
+RoleColor Distribution:
+Builder: 0.53
+Thriver: 0.27
+Enabler: 0.14
+Supportee: 0.06
+
+Dominant RoleColor: Builder
+
+Rewritten Resume Summary:
+Strategic professional focused on designing scalable systems and driving long-term innovation. Experienced in architecting solutions that enable sustainable growth and forward-thinking development.

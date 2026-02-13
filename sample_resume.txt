@@ -1,0 +1,45 @@
+Professional Summary
+Machine Learning Scientist (Ph.D., Computer Science) with 10 years of experience. Strong proficiency in building deep learning, transformer, multimodal, CV, NLP, RAG, and LLM-enabled systems from prototyping through deployment. Delivered large-scale ML pipelines on 10+ TB datasets, improving model accuracy by up to 30–45% while reducing GPU compute by 55%. Strong quantitative and evaluation foundation with hands-on skills in Python, PyTorch/TensorFlow, Hugging Face, CUDA, Docker/Kubernetes, and cloud (AWS/Azure). Published 10+ papers (IEEE/AAAI) and filed 2 patents; track record translating research into AI solutions.
+
+Skills
+ML/AI: Transformers, LLMs, RAG, Multimodal Learning, NLP, CV, Generative AI
+Frameworks: PyTorch, TensorFlow, Hugging Face, scikit-learn, Langchain
+Programming: Python (NumPy, Pandas), MATLAB, SQL
+MLOps: Docker, Kubernetes, CI/CD, GitHub, Linux, CUDA, REST APIs
+Cloud/Tools: AWS, SageMaker, Azure AI, Jupyter, Google Earth Engine, LaTeX, IBM SPSS
+Data Processing: Feature Engineering, Data Cleaning, Transformation & Visualization
+Soft Skills: Research-to-Deployment, Mentorship, Team Collaboration, Strategic Planning
+
+Work Experience
+Applied AI Specialist | Micro1 (Canada) Aug 2025 - Present
+• Designed LLM evaluation frameworks focused on reasoning quality, factual consistency, and instruction-following, combining automated metrics with structured human review to reduce failure modes.
+• Built prompt suites and test sets to iterate through error analysis and reduce recurring failure modes, improving consistency.
+• Built annotation guidelines & scoring rubrics to standardize evaluations.
+
+Machine Learning Scientist | BITS Pilani (India) June 2024 - June 2025
+• Owned an end-to-end complex image time-series analytics pipeline: downloaded and managed 10+ TB data; built robust preprocessing using NumPy/Pandas to produce model-ready training datasets.
+• Designed and implemented a transformer architecture tailored for large-scale image sequences.
+• Improved performance by up to 30% while reducing GPU compute memory by 55%.
+• Optimized training and inference enabling scalable experiments.
+• Deployed the model as a production service on Kubernetes and CUDA cluster (A100 GPUs).
+
+Senior Research Fellow (ML) | BITS Pilani (India) Jan 2018 - May 2024
+• Built and evaluated deep learning systems achieving 25% error reduction on key tasks.
+• Designed and optimized end-to-end pipelines for 10+ TB datasets.
+• Improved efficiency of research systems leading to faster iteration cycles.
+• Led & mentored 10+ ML projects from conception to deployment, resulting in 10+ publications.
+
+Assistant System Engineer | Tata Consultancy Services (India) Aug 2016 - Dec 2017
+• Built and optimized ETL pipelines to automate enterprise workflows.
+• Increased data pipeline efficiency by 25%.
+• Built data quality checks and exception-handling logic.
+
+Back End Developer | Dynamic Verticals Softwares (India) Jan 2014 - July 2014
+• Built optimized SQL queries and managed relational databases.
+• Integrated backend business logic with front-end systems.
+• Increased query performance and reduced response time.
+
+Education
+PhD, Computer Science – BITS Pilani (2018–2024)
+M.Tech, Computer Science – PEC Chandigarh (2014–2016)
+B.Tech, Computer Science – Punjab Technical University (2010–2014)
